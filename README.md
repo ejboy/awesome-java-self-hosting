@@ -72,6 +72,7 @@ Persist database files and uploads deliberately, including when using containers
 - [Prometheus](https://prometheus.io/docs/introduction/overview/) and [Grafana](https://grafana.com/docs/grafana/latest/) - A flexible, extensible metrics and dashboard stack when retention, alerting, integrations, or multiple hosts justify it.
 - [Prometheus Node Exporter](https://prometheus.io/docs/guides/node-exporter/) - Export Linux host metrics such as CPU, memory, filesystem, and network data for Prometheus.
 - [Uptime Kuma](https://github.com/louislam/uptime-kuma) - Self-hosted HTTP, TCP, DNS, and other uptime checks with a straightforward status dashboard.
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - Monitor public HTTP endpoints, response-time history, TLS certificates and domain expiry for self-hosted applications, with shareable status pages.
 - [StatLite](https://github.com/PVRLabs/statlite) - Lightweight self-hosted monitoring for a small number of Java applications and hosts, with local SQLite storage and support for Spring Boot metrics.
 - [Lightweight Spring Boot Monitoring Without Prometheus and Grafana](https://pvrlabs.xyz/articles/lightweight-spring-boot-monitoring.html) - A practical walkthrough of monitoring Spring Boot Actuator metrics on a small self-managed host.
 
